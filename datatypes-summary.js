@@ -36,9 +36,40 @@ let myobj={
 }
 
 const myFunction = function(){
-    console.log("hello world");
+    // console.log("hello world");
 }
 
 // console.log(typeof bigNumber);
 // console.log(typeof outsideTemp)
-console.log(typeof scoreValue)
+// console.log(typeof scoreValue)
+// console.log(typeof anotherId)
+
+
+
+//stack (premitive), heap (non-premitive)
+
+// let mysoftwarename = "vinimay"
+// console.log(mysoftwarename)
+
+
+
+let mysoftwarename = "vinimay.co.in"
+
+let anothername= globalThis.mysoftwarename
+anothername = "codewithvinimay.com"
+
+console.log(mysoftwarename);
+console.log(anothername);
+
+
+let userOne = {
+    email:"user@gogle.com",
+    upi:"user@upi",
+    password:"1234"
+}
+
+let userTwo = userOne
+userTwo.email = "twoemail01@gmail.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
